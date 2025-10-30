@@ -1,0 +1,40 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/Profile.png</file>
+        <file>images/ADD.png</file>
+        <file>images/page.jpeg</file>
+        <file>images/File_hover.png</file>
+        <file>images/HelpCircle_hover.png</file>
+        <file>images/PlusCircle_hover.png</file>
+        <file>images/Power_hover.png</file>
+        <file>images/ProfileIcon_hover.png</file>
+        <file>images/Settings_hover.png</file>
+        <file>images/Doc.png</file>
+        <file>images/EXIT.png</file>
+        <file>images/Hepl.png</file>
+        <file>images/Settingss.png</file>
+        <file>images/File.png</file>
+        <file>images/HelpCircle.png</file>
+        <file>images/IkonProf.png</file>
+        <file>images/PlusCircle.png</file>
+        <file>images/Power.png</file>
+        <file>images/Settings.png</file>
+        <file>images/ADDTEM.png</file>
+        <file>images/Circle.png</file>
+        <file>images/basedata.png</file>
+        <file>images/basedatasettings.png</file>
+        <file>images/bigbasedata.png</file>
+        <file>images/Registr.png</file>
+        <file>images/cleye.png</file>
+        <file>images/opeye.png</file>
+        <file>images/groap.png</file>
+        <file>images/PAGE1.png</file>
+        <file>images/PAGE2.png</file>
+        <file>images/PAGE3.png</file>
+        <file>images/PAGE4.png</file>
+        <file>images/PAGE5.png</file>
+        <file>images/PAGE6.png</file>
+        <file>images/TR.png</file>
+        <file>images/default_avatar.png</file>
+    </qresource>
+</RCC>
